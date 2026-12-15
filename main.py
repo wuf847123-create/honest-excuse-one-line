@@ -2,7 +2,9 @@
 
 The joke: three days of perfectionist "improving" that somehow
 produced exactly the draft that already existed on Monday, delivered
-with the formal email sign-off that gives the game away.
+with the formal email sign-off that gives the game away. The work is
+attached, so the boss has a reason to forgive — which is why this
+excuse might actually work.
 """
 
 import os
